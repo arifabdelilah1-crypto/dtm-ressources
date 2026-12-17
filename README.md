@@ -8,6 +8,8 @@
 
 ## Démos en ligne
 
+- **Toutes les démos** → https://arifabdelilah1-crypto.github.io/dtm-ressources/demos/
+- **Pilotage immobilier** : application de démonstration pour un promoteur (programmes et stock, leads et ventes, appels de fonds, équipe commerciale, automatisations), données fictives → https://arifabdelilah1-crypto.github.io/dtm-ressources/demo-immobilier/
 - **Pilotage chantiers** : application de démonstration pour une entreprise d'aménagement (vue direction, chantiers, devis, fournisseurs, trésorerie, équipes, automatisations), données fictives → https://arifabdelilah1-crypto.github.io/dtm-ressources/demo-chantiers/
 
 Besoin d'un dashboard de production en temps réel ? Diagnostic gratuit de 20 min : https://www.digitechmaroc.com/fr/appointment
